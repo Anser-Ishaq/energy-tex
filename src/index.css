@@ -1,0 +1,87 @@
+@media (max-width:768px) {
+    .navbar-brand img {
+        width: 70px !important;
+        height: 85px !important;
+        max-height: 85px !important;
+    }
+
+    .main-header {
+        height: 80px !important;
+    }
+
+    header.main-header .header-sticky {
+        padding: 0 !important;
+    }
+}
+
+.topbar {
+    padding: 0 !important;
+    margin: 10px 0px 10px 0px !important;
+}
+
+.card-paragraph {
+    display: -webkit-box;
+    /* Use flexbox layout */
+    -webkit-box-orient: vertical;
+    /* Set box orientation to vertical */
+    -webkit-line-clamp: 2;
+    /* Limit to 2 lines */
+    overflow: hidden;
+    /* Hide overflow */
+    text-overflow: ellipsis;
+    /* Show ellipsis for overflow text */
+    height: 3.6em;
+    /* Adjust height for two lines */
+    line-height: 1.8em;
+
+}
+
+
+.col-lg-7 {
+    width: 77.33333% !important;
+}
+
+
+
+.nav-item.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: white;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.dropdown-item {
+    padding: 8px 16px;
+}
+
+.dropdown-link {
+    text-decoration: none;
+    color: black;
+    /* Default black text */
+    display: block;
+}
+
+.dropdown-item:hover {
+    background-color: #89EA5F;
+    /* Green background on hover */
+}
+
+.dropdown-link:hover {
+    color: white;
+    /* White text on hover */
+}
+
+.dropdown-menu {
+    display: none;
+}
+
+.nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+}
